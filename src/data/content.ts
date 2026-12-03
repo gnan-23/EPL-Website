@@ -755,6 +755,14 @@ export const galleryItems: GalleryItem[] = [
   {
     caption: " ",
     image: "/gallery/G-6.jpeg"
+  },
+  {
+    caption: " ",
+    image: "/gallery/G-7.jpeg"
+  },
+  {
+    caption: " ",
+    image: "/gallery/G-8.jpeg"
   }
 ];
 
